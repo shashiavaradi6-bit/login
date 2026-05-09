@@ -1,0 +1,173 @@
+head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Car Booking Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        header{
+            background:#111;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#222;
+            padding:10px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-size:18px;
+        }
+
+        .hero{
+            height:400px;
+            background:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop') center/cover;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            color:white;
+            text-align:center;
+        }
+
+        .hero h1{
+            font-size:50px;
+            background:rgba(0,0,0,0.5);
+            padding:20px;
+            border-radius:10px;
+        }
+
+        .cars{
+            padding:40px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            border-radius:10px;
+            overflow:hidden;
+            box-shadow:0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .card img{
+            width:100%;
+            height:200px;
+            object-fit:cover;
+        }
+
+        .card-content{
+            padding:20px;
+        }
+
+        .card-content h2{
+            margin-bottom:10px;
+        }
+
+        .price{
+            color:green;
+            font-size:20px;
+            margin:10px 0;
+        }
+
+        button{
+            background:#111;
+            color:white;
+            border:none;
+            padding:10px 20px;
+            cursor:pointer;
+            border-radius:5px;
+        }
+
+        button:hover{
+            background:#ff6600;
+        }
+
+        footer{
+            background:#111;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Luxury Car Booking</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Cars</a>
+        <a href="#">Booking</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Book Your Dream Car Today</h1>
+    </section>
+
+    <section class="cars">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?q=80&w=1200&auto=format&fit=crop" alt="Car">
+            <div class="card-content">
+                <h2>BMW M4</h2>
+                <p>Luxury sports car with premium features.</p>
+                <div class="price">₹5000 / day</div>
+                <button onclick="bookCar('BMW M4')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop" alt="Car">
+            <div class="card-content">
+                <h2>Audi R8</h2>
+                <p>Powerful performance and stylish design.</p>
+                <div class="price">₹7000 / day</div>
+                <button onclick="bookCar('Audi R8')">Book Now</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop" alt="Car">
+            <div class="card-content">
+                <h2>Mercedes AMG</h2>
+                <p>Comfortable and premium luxury ride.</p>
+                <div class="price">₹6500 / day</div>
+                <button onclick="bookCar('Mercedes AMG')">Book Now</button>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>© 2026 Car Booking Website</p>
+    </footer>
+
+    <script>
+        function bookCar(carName){
+            alert("You booked: " + carName);
+        }
+    </script>
+
+</body>
+</html>
